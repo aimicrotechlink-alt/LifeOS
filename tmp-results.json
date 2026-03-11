@@ -1,0 +1,145 @@
+﻿{
+  "config": {
+    "rootDir": "C:/Users/aimic/App challange2",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/aimic/App challange2/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/aimic/App challange2",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.2",
+    "workers": 6,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "tests\\e2e.spec.js",
+      "file": "tests/e2e.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "LifeOS End-to-End Tests",
+          "file": "tests/e2e.spec.js",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should simulate chat in Agents Hub",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 869,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Finance Agent', exact: true })\nExpected: visible\nError: strict mode violation: getByRole('heading', { name: 'Finance Agent', exact: true }) resolved to 2 elements:\n    1) <h3 class=\"font-semibold text-white\">Finance Agent</h3> aka getByRole('button', { name: 'Finance Agent Bookkeeping,' })\n    2) <h2 class=\"text-xl font-bold text-white\">Finance Agent</h2> aka locator('h2')\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Finance Agent', exact: true })\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Finance Agent', exact: true })\nExpected: visible\nError: strict mode violation: getByRole('heading', { name: 'Finance Agent', exact: true }) resolved to 2 elements:\n    1) <h3 class=\"font-semibold text-white\">Finance Agent</h3> aka getByRole('button', { name: 'Finance Agent Bookkeeping,' })\n    2) <h2 class=\"text-xl font-bold text-white\">Finance Agent</h2> aka locator('h2')\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Finance Agent', exact: true })\u001b[22m\n\n    at C:\\Users\\aimic\\App challange2\\tests\\e2e.spec.js:63:85",
+                        "location": {
+                          "file": "C:\\Users\\aimic\\App challange2\\tests\\e2e.spec.js",
+                          "column": 85,
+                          "line": 63
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 61 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Finance Agent'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 62 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Finance Agent'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m2\u001b[39m)\u001b[33m;\u001b[39m \u001b[90m// One in sidebar, one in chat header\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 63 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Finance Agent'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 64 |\u001b[39m\n \u001b[90m 65 |\u001b[39m     \u001b[90m// Type a message\u001b[39m\n \u001b[90m 66 |\u001b[39m     \u001b[36mconst\u001b[39m input \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByPlaceholder(\u001b[32m'Message Finance Agent...'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\aimic\\App challange2\\tests\\e2e.spec.js",
+                            "column": 85,
+                            "line": 63
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Finance Agent', exact: true })\nExpected: visible\nError: strict mode violation: getByRole('heading', { name: 'Finance Agent', exact: true }) resolved to 2 elements:\n    1) <h3 class=\"font-semibold text-white\">Finance Agent</h3> aka getByRole('button', { name: 'Finance Agent Bookkeeping,' })\n    2) <h2 class=\"text-xl font-bold text-white\">Finance Agent</h2> aka locator('h2')\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Finance Agent', exact: true })\u001b[22m\n\n\n  61 |     await expect(page.getByRole('heading', { name: 'Finance Agent', exact: true }).first()).toBeVisible();\n  62 |     await expect(page.getByRole('heading', { name: 'Finance Agent', exact: true })).toHaveCount(2); // One in sidebar, one in chat header\n> 63 |     await expect(page.getByRole('heading', { name: 'Finance Agent', exact: true })).toBeVisible();\n     |                                                                                     ^\n  64 |\n  65 |     // Type a message\n  66 |     const input = page.getByPlaceholder('Message Finance Agent...');\n    at C:\\Users\\aimic\\App challange2\\tests\\e2e.spec.js:63:85"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-10T08:04:37.719Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\aimic\\App challange2\\test-results\\tests-e2e-LifeOS-End-to-En-14040-simulate-chat-in-Agents-Hub\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\aimic\\App challange2\\tests\\e2e.spec.js",
+                        "column": 85,
+                        "line": 63
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "88e9a896ce08953ae394-5c98d02d1f034ca83c31",
+              "file": "tests/e2e.spec.js",
+              "line": 53,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-03-10T08:04:36.464Z",
+    "duration": 2323.3830000000003,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}
